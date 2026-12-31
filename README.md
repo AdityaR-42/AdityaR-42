@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm Aditya VR 👋
 
-<!--
-**AdityaR-42/AdityaR-42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Second-year BS-MS student at **IIT Dharwad**
 
-Here are some ideas to get you started:
+💻 Exploring web development and programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+HTML · CSS · JavaScript · C · Python
+
+### Projects
+- 🎮 [Stone Paper Scissors](https://github.com/AdityaR-42/STONE-PAPER-SCISSOR)
+- ❌⭕ Tic Tac Toe
+
+### Connect with me
+- 🌐 [Personal Portfolio](https://adityavr.is-a.dev/)
+- 💻 [GitHub](https://github.com/AdityaR-42)
+
+---
+
+*Always learning, building and improving.*
