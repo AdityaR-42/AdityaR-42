@@ -1,4 +1,4 @@
-# Hey, I'm Aditya VR 👋
+# Hey, I'm Aditya Vaijinath Rajnalkar 👋
 
 🎓 Second-year BS-MS student at **IIT Dharwad**
 
