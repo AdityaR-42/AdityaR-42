@@ -8,8 +8,8 @@
 HTML · CSS · JavaScript · C · Python
 
 ### Projects
-- 🎮 [Stone Paper Scissors](https://github.com/AdityaR-42/project-1)
-- ❌⭕ [Tic Tac Toe](https://github.com/AdityaR-42/project-2)
+- 🎮 [Stone Paper Scissors](https://github.com/AdityaR-42/project-1/)
+- ❌⭕ [Tic Tac Toe](https://github.com/AdityaR-42/project-2/)
 
 ### Connect with me
 - 🌐 [Personal Portfolio](https://adityavr.is-a.dev/)
